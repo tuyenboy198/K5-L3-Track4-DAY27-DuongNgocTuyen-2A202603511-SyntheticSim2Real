@@ -1,0 +1,227 @@
+{
+  "min_clean_precision": 0.98,
+  "runs": [
+    {
+      "data": "data\\my_data",
+      "scenario": "original",
+      "grid_points": 361,
+      "feasible_points": 342,
+      "default": {
+        "min_iou": 0.6,
+        "min_score": 0.55,
+        "kept_total": 421,
+        "kept_in_audit": 43,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0
+      },
+      "chosen": {
+        "min_iou": 0.45,
+        "min_score": 0.4,
+        "kept_total": 421,
+        "kept_in_audit": 43,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0,
+        "plateau_size": 210,
+        "margin_grid_steps": 7.0
+      },
+      "cp5_default": {
+        "alpha": 0.3,
+        "night_rain_recall": 0.866667,
+        "day_clear_f1": 0.955801,
+        "curated_gen": 311
+      },
+      "cp5_tuned": {
+        "alpha": 0.3,
+        "night_rain_recall": 0.866667,
+        "day_clear_f1": 0.955801,
+        "curated_gen": 311
+      },
+      "night_rain_recall_delta": 0.0
+    },
+    {
+      "data": "tests\\fixtures\\P1",
+      "scenario": "original",
+      "grid_points": 361,
+      "feasible_points": 342,
+      "default": {
+        "min_iou": 0.6,
+        "min_score": 0.55,
+        "kept_total": 417,
+        "kept_in_audit": 41,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0
+      },
+      "chosen": {
+        "min_iou": 0.45,
+        "min_score": 0.4,
+        "kept_total": 417,
+        "kept_in_audit": 41,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0,
+        "plateau_size": 210,
+        "margin_grid_steps": 7.0
+      },
+      "cp5_default": {
+        "alpha": 0.2,
+        "night_rain_recall": 0.95,
+        "day_clear_f1": 0.950549,
+        "curated_gen": 311
+      },
+      "cp5_tuned": {
+        "alpha": 0.2,
+        "night_rain_recall": 0.95,
+        "day_clear_f1": 0.950549,
+        "curated_gen": 311
+      },
+      "night_rain_recall_delta": 0.0
+    },
+    {
+      "data": "tests\\fixtures\\P2",
+      "scenario": "original",
+      "grid_points": 361,
+      "feasible_points": 358,
+      "default": {
+        "min_iou": 0.6,
+        "min_score": 0.55,
+        "kept_total": 444,
+        "kept_in_audit": 44,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0
+      },
+      "chosen": {
+        "min_iou": 0.4,
+        "min_score": 0.4,
+        "kept_total": 444,
+        "kept_in_audit": 44,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0,
+        "plateau_size": 196,
+        "margin_grid_steps": 7.0
+      },
+      "cp5_default": {
+        "alpha": 0.2,
+        "night_rain_recall": 0.966667,
+        "day_clear_f1": 0.952381,
+        "curated_gen": 323
+      },
+      "cp5_tuned": {
+        "alpha": 0.2,
+        "night_rain_recall": 0.966667,
+        "day_clear_f1": 0.952381,
+        "curated_gen": 323
+      },
+      "night_rain_recall_delta": 0.0
+    },
+    {
+      "data": "data\\my_data",
+      "scenario": "noisy_verifier",
+      "grid_points": 361,
+      "feasible_points": 316,
+      "default": {
+        "min_iou": 0.6,
+        "min_score": 0.55,
+        "kept_total": 317,
+        "kept_in_audit": 31,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0
+      },
+      "chosen": {
+        "min_iou": 0.25,
+        "min_score": 0.3,
+        "kept_total": 421,
+        "kept_in_audit": 43,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0,
+        "plateau_size": 72,
+        "margin_grid_steps": 4.0
+      },
+      "cp5_default": {
+        "alpha": 0.3,
+        "night_rain_recall": 0.866667,
+        "day_clear_f1": 0.958449,
+        "curated_gen": 237
+      },
+      "cp5_tuned": {
+        "alpha": 0.3,
+        "night_rain_recall": 0.866667,
+        "day_clear_f1": 0.955801,
+        "curated_gen": 311
+      },
+      "night_rain_recall_delta": 0.0
+    },
+    {
+      "data": "tests\\fixtures\\P1",
+      "scenario": "noisy_verifier",
+      "grid_points": 361,
+      "feasible_points": 299,
+      "default": {
+        "min_iou": 0.6,
+        "min_score": 0.55,
+        "kept_total": 302,
+        "kept_in_audit": 33,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0
+      },
+      "chosen": {
+        "min_iou": 0.25,
+        "min_score": 0.3,
+        "kept_total": 417,
+        "kept_in_audit": 41,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0,
+        "plateau_size": 72,
+        "margin_grid_steps": 4.0
+      },
+      "cp5_default": {
+        "alpha": 0.2,
+        "night_rain_recall": 0.95,
+        "day_clear_f1": 0.947945,
+        "curated_gen": 234
+      },
+      "cp5_tuned": {
+        "alpha": 0.2,
+        "night_rain_recall": 0.95,
+        "day_clear_f1": 0.950549,
+        "curated_gen": 311
+      },
+      "night_rain_recall_delta": 0.0
+    },
+    {
+      "data": "tests\\fixtures\\P2",
+      "scenario": "noisy_verifier",
+      "grid_points": 361,
+      "feasible_points": 317,
+      "default": {
+        "min_iou": 0.6,
+        "min_score": 0.55,
+        "kept_total": 318,
+        "kept_in_audit": 34,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0
+      },
+      "chosen": {
+        "min_iou": 0.25,
+        "min_score": 0.25,
+        "kept_total": 443,
+        "kept_in_audit": 44,
+        "clean_precision_kept": 1.0,
+        "dirty_rejection_recall": 1.0,
+        "plateau_size": 81,
+        "margin_grid_steps": 5.0
+      },
+      "cp5_default": {
+        "alpha": 0.2,
+        "night_rain_recall": 0.966667,
+        "day_clear_f1": 0.955307,
+        "curated_gen": 239
+      },
+      "cp5_tuned": {
+        "alpha": 0.2,
+        "night_rain_recall": 0.966667,
+        "day_clear_f1": 0.952381,
+        "curated_gen": 322
+      },
+      "night_rain_recall_delta": 0.0
+    }
+  ]
+}
